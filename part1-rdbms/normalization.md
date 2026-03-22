@@ -49,3 +49,17 @@ High risk of partial updates
 Reference columns:
 
 sales_rep_id, office_address
+
+
+## Normalization Justification
+At first, keeping all data in one table may look simple and easy to manage. But in the given orders_flat.csv, this approach creates many problems in real usage. The table contains customer, product, sales representative, and order details all together, which causes a lot of repeated data.
+
+For example, the office_address of a sales representative is repeated in many rows. If the address changes, we have to update it in every row. If we miss even one row, the data becomes inconsistent.
+
+Similarly, product details like product_name and unit_price are repeated for every order. This increases unnecessary data storage and can lead to mistakes if values are not updated properly everywhere.
+
+There are also other issues. We cannot add a new product unless there is an order. Also, if we delete an order, we may lose important product or customer information if that was the only record.
+
+Normalization solves these problems by separating the data into different tables like customers, products, orders, and sales representatives. This reduces repetition, keeps data clean, and makes updates easier.
+
+So, normalization is not over-engineering. It is a good practice that helps in maintaining accurate and reliable data, especially when the system grows bigger.

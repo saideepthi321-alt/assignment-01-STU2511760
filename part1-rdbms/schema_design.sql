@@ -33,7 +33,8 @@ CREATE TABLE order_items (
     order_id INT NOT NULL,
     product_id INT NOT NULL,
     quantity INT NOT NULL,
-    
+    total_amount DECIMAL(10,2),
+
     FOREIGN KEY (order_id) REFERENCES orders(order_id),
     FOREIGN KEY (product_id) REFERENCES products(product_id)
 );
@@ -68,8 +69,8 @@ INSERT INTO orders VALUES
 (305, 5, 205, '2024-01-14');
 
 INSERT INTO order_items VALUES
-(1, 301, 101, 1),
-(2, 301, 103, 2),
-(3, 302, 102, 1),
-(4, 303, 104, 1),
-(5, 304, 105, 3);
+(1, 301, 101, 1, 75000.00),
+(2, 301, 103, 2, 4000.00),
+(3, 302, 102, 1, 30000.00),
+(4, 303, 104, 1, 1500.00),
+(5, 304, 105, 3, 2400.00);

@@ -1,0 +1,66 @@
+[
+  {
+    "_id": "ELEC1001",
+    "name": "Samsung 55-inch 4K Smart TV",
+    "category": "Electronics",
+    "price": 52000,
+    "brand": "Samsung",
+    "warranty_years": 2,
+    "specifications": {
+      "resolution": "4K UHD",
+      "display_type": "LED",
+      "voltage": "220-240V",
+      "hdmi_ports": 3,
+      "smart_tv": true
+    },
+    "ratings": {
+      "average": 4.5,
+      "reviews_count": 1200
+    },
+    "available": true,
+    "tags": ["tv", "smart tv", "electronics"]
+  },
+  {
+    "_id": "CLOT2001",
+    "name": "Men's Casual Cotton Shirt",
+    "category": "Clothing",
+    "price": 1499,
+    "brand": "Allen Solly",
+    "size_options": ["S", "M", "L", "XL"],
+    "colors_available": ["Blue", "White", "Black"],
+    "material": "100% Cotton",
+    "fit_type": "Regular Fit",
+    "care_instructions": {
+      "wash": "Machine wash",
+      "iron": "Medium heat",
+      "dry_clean": false
+    },
+    "ratings": {
+      "average": 4.2,
+      "reviews_count": 350
+    },
+    "available": true
+  },
+  {
+    "_id": "GROC3001",
+    "name": "Amul Fresh Milk 1L",
+    "category": "Groceries",
+    "price": 60,
+    "brand": "Amul",
+    "expiry_date": "2024-12-20",
+    "manufacturing_date": "2024-12-15",
+    "nutritional_info": {
+      "calories": 60,
+      "protein": "3.2g",
+      "fat": "3.5g",
+      "calcium": "120mg"
+    },
+    "storage_instructions": "Keep refrigerated",
+    "quantity": {
+      "unit": "litre",
+      "value": 1
+    },
+    "organic": false,
+    "available": true
+  }
+]
